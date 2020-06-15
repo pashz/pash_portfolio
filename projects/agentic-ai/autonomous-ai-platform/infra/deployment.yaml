@@ -1,0 +1,97 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: agent-platform-backend
+  namespace: agentic-ai
+  labels:
+    app: agent-platform
+    component: backend
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: agent-platform
+      component: backend
+  template:
+    metadata:
+      labels:
+        app: agent-platform
+        component: backend
+    spec:
+      containers:
+      - name: backend
+        image: zahidpasha/agent-platform-backend:v1.0.0
+        ports:
+        - containerPort: 8000
+        env:
+        - name: DATABASE_URL
+          valueFrom:
+            secretKeyRef:
+              name: agent-platform-secrets
+              key: database-url
+        - name: REDIS_HOST
+          value: "redis-service"
+        - name: SECRET_KEY
+          valueFrom:
+            secretKeyRef:
+              name: agent-platform-secrets
+              key: secret-key
+        resources:
+          requests:
+            memory: "512Mi"
+            cpu: "250m"
+          limits:
+            memory: "2Gi"
+            cpu: "1000m"
+        livenessProbe:
+          httpGet:
+            path: /health
+            port: 8000
+          initialDelaySeconds: 30
+          periodSeconds: 10
+        readinessProbe:
+          httpGet:
+            path: /health
+            port: 8000
+          initialDelaySeconds: 5
+          periodSeconds: 5
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: agent-platform-backend-service
+  namespace: agentic-ai
+spec:
+  selector:
+    app: agent-platform
+    component: backend
+  ports:
+  - port: 80
+    targetPort: 8000
+  type: ClusterIP
+---
+apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: agent-platform-backend-hpa
+  namespace: agentic-ai
+spec:
+  scaleTargetRef:
+    apiVersion: apps/v1
+    kind: Deployment
+    name: agent-platform-backend
+  minReplicas: 3
+  maxReplicas: 20
+  metrics:
+  - type: Resource
+    resource:
+      name: cpu
+      target:
+        type: Utilization
+        averageUtilization: 70
+  - type: Resource
+    resource:
+      name: memory
+      target:
+        type: Utilization
+        averageUtilization: 80

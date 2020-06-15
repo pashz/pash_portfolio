@@ -1,0 +1,11 @@
+kfp==1.8.12
+mlflow==1.28.0
+pandas==1.4.0
+numpy==1.22.0
+scikit-learn==1.0.2
+apache-beam==2.40.0
+evidently==0.1.50
+feast==0.22.0
+tensorflow==2.9.0
+joblib==1.1.0
+pyyaml==6.0
