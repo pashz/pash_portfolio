@@ -26,3 +26,5 @@ An autonomous research agent built with CrewAI that conducts deep-dive literatur
 - `agents.py` - Agent definitions and tool configurations
 - `tasks.py` - Task specifications and output schemas
 - `requirements.txt` - Dependencies
+
+# 2026-06-10
