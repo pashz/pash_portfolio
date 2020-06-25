@@ -27,3 +27,5 @@ A robust, Airflow-orchestrated ETL platform with built-in data quality gates, sc
 - `etl.py` - Core ETL logic and quality checks
 - `dag.py` - Airflow DAG definitions
 - `requirements.txt` - Dependencies
+
+# 2026-06-10
