@@ -264,3 +264,5 @@ class HierarchicalTopology:
             child = self.nodes[edge[1]]
             lines.append(f"    {parent.agent_id}[{parent.node_type.value}] --> {child.agent_id}[{child.node_type.value}]")
         return "\n".join(lines)
+
+# 2026-06-10
