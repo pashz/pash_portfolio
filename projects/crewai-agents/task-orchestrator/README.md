@@ -26,3 +26,5 @@ A dynamic task orchestration system built on CrewAI that decomposes complex, hig
 - `decomposer.py` - Task decomposition logic
 - `agents.py` - Hierarchical agent definitions
 - `requirements.txt` - Dependencies
+
+# 2026-06-10
