@@ -25,3 +25,5 @@ A comprehensive churn prediction and analysis project for a telecom subscription
 - `churn_model.py` - Classification and survival model pipeline
 - `analysis.ipynb` - Full business analysis with visualizations
 - `requirements.txt` - Dependencies
+
+# 2026-06-10
