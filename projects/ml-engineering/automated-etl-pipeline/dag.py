@@ -164,3 +164,5 @@ with DAG(
     )
 
     extract_group >> quality_gate >> dbt_run >> update_marts
+
+# 2026-06-10
