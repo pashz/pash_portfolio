@@ -28,3 +28,5 @@ A production-grade MLOps pipeline built on Kubeflow and MLflow, demonstrating CI
 - `Dockerfile` - Container for pipeline components
 - `config.yaml` - Pipeline configuration and hyperparameters
 - `requirements.txt` - Dependencies
+
+# 2026-06-10
