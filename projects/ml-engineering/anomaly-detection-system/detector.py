@@ -254,3 +254,5 @@ if __name__ == "__main__":
     results = detector.predict(test)
     for i, r in enumerate(results):
         print(f"Sample {i}: Score={r.score:.4f}, Anomaly={r.is_anomaly}, Confidence={r.confidence:.2f}")
+
+# 2026-06-10
