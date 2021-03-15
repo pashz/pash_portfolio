@@ -26,3 +26,5 @@ A real-time sentiment analysis pipeline for Twitter data, classifying tweets int
 - `sentiment_model.py` - Core model training and inference
 - `preprocess.py` - Text cleaning and tokenization pipeline
 - `requirements.txt` - Dependencies
+
+# 2026-06-10
