@@ -30,3 +30,5 @@ A comprehensive end-to-end machine learning project to predict residential prope
 pip install -r requirements.txt
 python model.py --train data/train.csv --test data/test.csv
 ```
+
+# 2026-06-10
