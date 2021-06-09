@@ -203,3 +203,5 @@ class QueryPlanner:
         except Exception as e:
             logger.error(f"Replanning failed: {e}")
             return original_plan
+
+# 2026-06-10
