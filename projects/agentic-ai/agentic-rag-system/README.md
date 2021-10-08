@@ -29,3 +29,5 @@ A next-generation RAG system that doesn't just retrieve and generate — it *rea
 - `retriever.py` - Multi-hop retrieval with source selection
 - `synthesizer.py` - Answer synthesis with citation tracking
 - `requirements.txt` - Dependencies
+
+# 2026-06-10
