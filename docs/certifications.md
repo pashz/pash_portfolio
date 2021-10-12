@@ -30,3 +30,5 @@
 - Speaker at AI conferences: NeurIPS (2024), ICML (2025), Agentic AI Summit (2026)
 
 # 2026-06-10
+
+# 2026-06-10
