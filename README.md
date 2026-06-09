@@ -95,9 +95,9 @@ pash_portfolio/
 
 ## Let's Connect
 
-- **Email:** zahid.pasha@example.com
-- **LinkedIn:** [linkedin.com/in/zahidpasha](https://linkedin.com/in/zahidpasha)
-- **Twitter/X:** [@zahidpasha_ai](https://twitter.com/zahidpasha_ai)
+- **Email:** contact@pasha.me
+- **LinkedIn:** [linkedin.com/in/zahidpasha](https://linkedin.com/in/thepasha)
+- **Twitter/X:** [@zahidpasha_ai](https://twitter.com/thesolutionary)
 - **Blog:** [zahidpasha.dev](https://zahidpasha.dev)
 
 ---
@@ -106,58 +106,3 @@ pash_portfolio/
 
 — **Zahid Pasha**, 2026
 
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
-
-# 2026-06-10
